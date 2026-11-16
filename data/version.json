@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-09T15:09:33.865Z",
+  "generated": "2026-11-16T14:46:36.976Z",
   "schema": 2,
   "source": "https://raw.githubusercontent.com/aniskip/sanitize_db_dump/main/skip_times_public.csv",
-  "sourceHash": "sha256:166cee8508288486831d865bc16adeb405628744e6043483133aa8ea872b5758",
-  "animeCount": 3268,
-  "rowCount": 76779
+  "sourceHash": "sha256:97e261a6d47a9a3da7550db3e2039966f5cb01dc664a11498701fc7231092a20",
+  "animeCount": 3278,
+  "rowCount": 76937
 }
